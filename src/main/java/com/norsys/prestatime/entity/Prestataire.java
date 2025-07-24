@@ -21,6 +21,8 @@ public class Prestataire {
     private  Long id;
     private String nom ;
     private String prenom;
-    private String adress;   //on a besoin de l'adress pour que  le client qui va etre un tell service de ce prestatire il va facilement trouver  son adress
+    private String ville;//on a besoin de l'adress pour que  le client qui va etre un tell service de ce prestatire il va facilement trouver  son adress
+    private  String specialite;
+
 
 }
