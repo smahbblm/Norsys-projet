@@ -1,4 +1,3 @@
-//cette interface sert  utiliser
 
 package com.norsys.prestatime.repository.prestataire;
 

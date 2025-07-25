@@ -14,14 +14,14 @@ import lombok.NoArgsConstructor;
 
 @Entity
 public class Prestataire {
-    //les attributs
+
     @Id
-    @GeneratedValue(strategy= GenerationType.IDENTITY ) //c'est pour dire à la base de données le clé primaire est id  qui va etre  génere  automatiquent quand
+    @GeneratedValue(strategy= GenerationType.IDENTITY )
 
     private  Long id;
     private String nom ;
     private String prenom;
-    private String ville;//on a besoin de l'adress pour que  le client qui va etre un tell service de ce prestatire il va facilement trouver  son adress
+    private String ville;
     private  String specialite;
 
 
