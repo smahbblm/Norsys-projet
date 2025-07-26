@@ -1,9 +1,7 @@
 package com.norsys.prestatime.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import com.fasterxml.jackson.annotation.JsonBackReference;
+import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -13,12 +11,18 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 
 @Entity
+@Table(name = "service")
 public class Service {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id ;
     private  String nomService ;
-    private String Discription;
+    private String Description;
     private  float prix ;
+
+    @ManyToOne
+    @JoinColumn(name = "prestataire_id", nullable = false)
+    @JsonBackReference
+    private Prestataire prestataire;
 }
