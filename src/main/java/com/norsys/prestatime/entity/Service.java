@@ -1,4 +1,5 @@
 package com.norsys.prestatime.entity;
+import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -19,6 +20,12 @@ public class Service {
     private  String nom ;
     private String description;
     private  double prix ;
+
+    // Chaque service est lié à un seul prestataire
+    @ManyToOne
+    @JoinColumn(name = "prestataire_id") // clé étrangère dans la table service
+    @JsonBackReference
+    private Prestataire prestataire;
 
 
 }
